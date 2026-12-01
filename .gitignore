@@ -1,0 +1,9 @@
+memory/
+src/_build_tmp/
+src/_obj_tmp/
+src/_publish_tmp/
+src/bin/
+src/obj/
+.vs/
+*.user
+*.suo
